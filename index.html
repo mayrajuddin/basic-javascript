@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    
+    <p id="demo"></p>
+    <p id="content">New Paragraph </p>
+    <!-- <button type="button" onclick="myFun()">click</button> -->
+    <p id="extenalJs">Flower is Flower </p>
+    <!-- <button type="button" onclick="exFun()">run</button> -->
+    <!-- <button type="button" onclick="print()">click to download this page</button> -->
+     <button>click </button>
+     <button  onclick="showDate()">show</button> <br>
+     <small id="show"></small>
+
+     
+    <script>
+        document.getElementById("demo").innerHTML= "javaScript first paragraph"
+        function myFun(){
+            document.getElementById("content").innerHTML= "Paragraph changed by JavaScript"
+        }
+        // alert("You have to Login First")
+        
+        const btn= document.querySelector("button")
+        btn.addEventListener('click', ()=> {
+            const changeCol =`rgb(${random(255)} ${random(255)} ${random(255)})`
+            document.body.style.backgroundColor= changeCol;
+        })
+         function random (number){
+            return Math.floor(Math.random() * (number+ 1))
+        }
+        
+        
+        
+    </script>
+    <script src="variable.js"></script>
+    <script src="array.js"></script>
+    <script src="PS.js"></script>
+</body>
+</html>
